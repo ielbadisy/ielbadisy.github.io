@@ -20,27 +20,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-  margin-bottom: 0em;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/clipboard/clipboard.min.js"></script>
@@ -67,93 +47,201 @@ div.csl-indent {
 </header>
 
 
+<ul class="menu">
+<li>
+<a href="#about">About</a>
+</li>
+<li>
+<a href="#research">Research</a>
+</li>
+<li>
+<a href="#software">Software</a>
+</li>
+<li>
+<a href="#publications">Publications</a>
+</li>
+<li>
+<a href="#teaching">Teaching</a>
+</li>
+<li>
+<a href="#notes">Notes</a>
+</li>
+<li>
+<a href="#contact">Contact</a>
+</li>
+<li>
+<a href="cv/cv.pdf">CV</a>
+</li>
+</ul>
+<hr>
+<div class="identity">
+<img class="profile-photo" src="profile.png" alt="Portrait of Imad EL BADISY">
+<p class="role">
+Research Engineer in Biostatistics and Machine Learning, PhD
+</p>
+<p class="affiliation">
+Mohammed VI Center for Research and Innovation · AI &amp; Data Science
+</p>
+<p class="links">
+<a href="mailto:elbadisyimad@gmail.com">Email</a> · <a href="https://github.com/ielbadisy">GitHub</a> · <a href="https://ma.linkedin.com/in/imad-el-badisy-360018281">LinkedIn</a> · <a href="cv/cv.pdf">CV</a>
+</p>
+</div>
+<h2 id="about" class="anchored">About</h2>
+<p>Research Engineer in Biostatistics and Machine Learning, PhD, working at the interface of computational biostatistics and machine learning. Moroccan and French national, husband and father. I hold a PhD from Aix-Marseille University (SESSTIM laboratory) on missing data and machine learning imputation methods for survival analysis. My work focuses on building methodological tools for health data science supporting biomedical research projects. I develop open-source R packages for survival analysis, missing data, and interpretable machine learning, and contribute as a consultant and trainer in biostatistics and health data science.</p>
+<h2 id="research" class="anchored">Research</h2>
+<ul>
+<li><strong>Survival machine learning</strong>: Individualized survival prediction | neural survival models | RMST-based summaries, and trajectory phenotyping.</li>
+<li><strong>Missing data</strong>: Evaluation of imputation strategies</li>
+<li><strong>Interpretable ML</strong>: Explanation workflows aligned with clinical reasoning, including SHAP-style attributions, PDP/ICE/ALE, and stability diagnostics.</li>
+<li><strong>Agentic data science</strong>: Increasingly focused on the agentic data science paradigm — building systems where autonomous agents orchestrate analytical workflows for health research.</li>
+</ul>
+<h2 id="software" class="anchored">Software</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Package</th>
+<th>Purpose</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>survalis</code></td>
+<td>Interpretable survival machine learning framework</td>
+<td><a href="https://CRAN.R-project.org/package=survalis">CRAN</a></td>
+</tr>
+<tr class="even">
+<td><code>survdnn</code></td>
+<td>Deep neural networks for survival analysis (R torch)</td>
+<td><a href="https://CRAN.R-project.org/package=survdnn">CRAN</a></td>
+</tr>
+<tr class="odd">
+<td><code>funcml</code></td>
+<td>Functional machine learning workflows</td>
+<td><a href="https://CRAN.R-project.org/package=funcml">CRAN</a></td>
+</tr>
+<tr class="even">
+<td><code>unsurv</code></td>
+<td>Unsupervised clustering of individualized survival curves</td>
+<td><a href="https://CRAN.R-project.org/package=unsurv">CRAN</a></td>
+</tr>
+<tr class="odd">
+<td><code>tvrmst</code></td>
+<td>Time-varying RMST from survival matrices</td>
+<td><a href="https://CRAN.R-project.org/package=tvrmst">CRAN</a></td>
+</tr>
+<tr class="even">
+<td><code>mcstatsim</code></td>
+<td>Monte Carlo statistical simulation (functional approach)</td>
+<td><a href="https://CRAN.R-project.org/package=mcstatsim">CRAN</a></td>
+</tr>
+<tr class="odd">
+<td><code>missCforest</code></td>
+<td>Ensemble conditional trees for missing data imputation</td>
+<td><a href="https://CRAN.R-project.org/package=missCforest">CRAN</a></td>
+</tr>
+</tbody>
+</table>
+<p>All packages on <a href="https://CRAN.R-project.org/search/?query=el+badisy">CRAN</a> · also available via <a href="https://ielbadisy.r-universe.dev">R-universe</a></p>
+<h2 id="publications" class="anchored">Selected Publications</h2>
+<ul>
+<li><p><strong>El Badisy I.</strong>, Assarag B., &amp; Belrhiti Z. (2026). Interpretable clinical decision support systems in high-risk pregnancy: A scoping review of models, methods, and implementation. <em>BMC Pregnancy and Childbirth</em>.</p></li>
+<li><p>Kadi C., Ahmadi N., Houdou A., <strong>El Badisy I.</strong>, et al.&nbsp;(2025). Differentiating latent tuberculosis from active tuberculosis through activation phenotypes and chemokine markers HLA-DR, CD38, MCP-1, and RANTES: A systematic review and meta-analysis. <em>Biomarker Insights</em>, 20, 11772719241312776.</p></li>
+<li><p><strong>El Badisy I.</strong>, Graffeo N., Khalis M., &amp; Giorgi R. (2024). Multi-metric comparison of machine learning imputation methods with application to breast cancer survival. <em>BMC Medical Research Methodology</em>, 24(1), 191.</p></li>
+<li><p><strong>El Badisy I.</strong>, BenBrahim Z., Khalis M., et al.&nbsp;(2024). Risk factors affecting patient survival with colorectal cancer in Morocco: Survival analysis using an interpretable machine learning approach. <em>Scientific Reports</em>, 14(1), 3556.</p></li>
+<li><p>Houdou A., <strong>El Badisy I.</strong>, Khomsi K., et al.&nbsp;(2024). Interpretable machine learning approaches for forecasting and predicting air pollution: A systematic review. <em>Aerosol and Air Quality Research</em>, 24(1), 230151.</p></li>
+<li><p>Zbiri S., Belghiti Alaoui A., <strong>El Badisy I.</strong>, et al.&nbsp;(2024). Private hospitals in low- and middle-income countries: A typology using the cluster method, the case of Morocco. <em>BMC Health Services Research</em>, 24(1), 1231.</p></li>
+<li><p>Blom I.M., Eissa M., Mattijsen J.C., <strong>El Badisy I.</strong>, et al.&nbsp;(2023). Effectiveness of greenhouse gas mitigation interventions for health-care systems: A systematic review. <em>Bulletin of the World Health Organization</em>, 102(3), 159.</p></li>
+<li><p>Khalis M., Toure A.B., <strong>El Badisy I.</strong>, et al.&nbsp;(2022). Relationship between meteorological and air quality parameters and COVID-19 in the Casablanca region, Morocco. <em>International Journal of Environmental Research and Public Health</em>, 19(9), 4989.</p></li>
+</ul>
+<p><strong>Selected talks:</strong></p>
+<ul>
+<li><strong>El Badisy I.</strong> et al.&nbsp;(2023). Comparison of missing data imputation methods in Cox regression with time-varying and non-linear covariate effects. <em>ISCB 2023</em>, Rome.</li>
+<li><strong>El Badisy I.</strong> et al.&nbsp;(2023). Missing data imputation using a meta-algorithm, metaCART: A simulation study under MCAR. <em>EpiClin 2023</em>, Nancy.</li>
+</ul>
+<h2 id="teaching" class="anchored">Teaching</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 45%">
+<col style="width: 40%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Course</th>
+<th>Institution</th>
+<th>Period</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AI for Public Health (ML, NLP, applied AI)</td>
+<td>Aix-Marseille University, SESSTIM</td>
+<td>2022 – present</td>
+</tr>
+<tr class="even">
+<td>Introduction to Biostatistics</td>
+<td>University Mohammed VI of Health Sciences (UM6SS)</td>
+<td>2021 – present</td>
+</tr>
+<tr class="odd">
+<td>Quantitative Epidemiology and Machine Learning</td>
+<td>Institut Mines-Télécom, IMT Atlantique</td>
+<td>2020 – present</td>
+</tr>
+</tbody>
+</table>
+<p><em>Outside working hours:</em> I organize <strong>Methods in Health Data Science with R</strong>, an independent online course pathway covering applied biostatistics, survival analysis, machine learning, and meta-analysis with R. <a href="https://mhdsr.com">Course website →</a></p>
+<h2 id="notes" class="anchored">Notes</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Note</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2026</td>
+<td><a href="./notes/dynamic-rmst.html">Dynamic RMST as an interpretable summary for predicted survival curves</a></td>
+<td>RMST</td>
+</tr>
+<tr class="even">
+<td>2026</td>
+<td><a href="./notes/functional-ml-r.html">Functional machine learning workflows in R</a></td>
+<td>R / ML</td>
+</tr>
+</tbody>
+</table>
+<p><a href="./notes/index.html">View all notes →</a></p>
+<h2 id="contact" class="anchored">Contact</h2>
+<p>For collaboration, methodological support, or consulting requests, please reach out by email.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 80%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Email</td>
+<td><a href="mailto:elbadisyimad@gmail.com">elbadisyimad@gmail.com</a></td>
+</tr>
+<tr class="even">
+<td>GitHub</td>
+<td><a href="https://github.com/ielbadisy">github.com/ielbadisy</a></td>
+</tr>
+<tr class="odd">
+<td>LinkedIn</td>
+<td><a href="https://ma.linkedin.com/in/imad-el-badisy-360018281">imad-el-badisy-360018281</a></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<footer>
+© 2026 Imad EL BADISY · Built with <a href="https://quarto.org">Quarto</a>
+</footer>
 
-<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
-<div id="ref-abdala2024emission" class="csl-entry" role="listitem">
-Abdala, Sammila Andrade, Kenza Khomsi, Anass Houdou, Ihssane El Marouani, Imad El Badisy, Houda Najmi, Majdouline Obtel, Lahcen Belyamani, Azeddine Ibrahimi, and Mohamed Khalis. 2024. <span>“Emission Reduction Strategies and Health: A Systematic Review on the Tools and Methods to Assess Co-Benefits.”</span> <em>BMJ Open</em> 14 (12): e083214.
-</div>
-<div id="ref-badisy2026interpretable" class="csl-entry" role="listitem">
-Badisy, Imad El, Bouchra Assarag, and Zakaria Belrhiti. 2026. <span>“Interpretable Clinical Decision Support Systems in High-Risk Pregnancy: A Scoping Review of Models, Methods, and Implementation.”</span> <em>BMC Pregnancy and Childbirth</em> 26 (1): 125.
-</div>
-<div id="ref-bnimoussa2026drivers" class="csl-entry" role="listitem">
-Bnimoussa, Jihad, Oumnia Bouaddi, Imad El Badisy, and Mohamed Khalis. 2026. <span>“Drivers of Youth Mental Health and Wellbeing: A Large-Scale Cross-Sectional Study in Morocco.”</span> <em>BMJ Open</em> 16 (6): e110683.
-</div>
-<div id="ref-bouaddi2026leveraging" class="csl-entry" role="listitem">
-Bouaddi, Oumnia, Imad El Badisy, Hafida Charaka, Houda EL Kirat, Mouna Boucham, Majdouline Obtel, Asmae Khattabi, Kenza Hassouni, Lahcen Belyamani, and Mohamed Khalis. 2026. <span>“Leveraging the Positive Deviance Approach to Drive Behavior Change in Noncommunicable Diseases: A Scoping Review.”</span> <em>Public Health Challenges</em> 5 (1): e70074.
-</div>
-<div id="ref-el_badisy_2026_20707605" class="csl-entry" role="listitem">
-EL BADISY, Imad. 2026. <span>“Funcml: Functional Machine Learning Software for r.”</span> Zenodo. <a href="https://doi.org/10.5281/zenodo.20707605">https://doi.org/10.5281/zenodo.20707605</a>.
-</div>
-<div id="ref-el2024riskcorrection" class="csl-entry" role="listitem">
-El Badisy, Imad, Zineb BenBrahim, Mohamed Khalis, Soukaina Elansari, Youssef ElHitmi, Fouad Abbass, Nawfal Mellas, and Karima El Rhazi. 2024a. <span>“Author Correction: Risk Factors Affecting Patients Survival with Colorectal Cancer in Morocco: Survival Analysis Using an Interpretable Machine Learning Approach.”</span> <em>Scientific Reports</em> 14: 9985. <a href="https://doi.org/10.1038/s41598-024-60557-x">https://doi.org/10.1038/s41598-024-60557-x</a>.
-</div>
-<div id="ref-el2024risk" class="csl-entry" role="listitem">
-———. 2024b. <span>“Risk Factors Affecting Patients Survival with Colorectal Cancer in Morocco: Survival Analysis Using an Interpretable Machine Learning Approach.”</span> <em>Scientific Reports</em> 14 (1): 3556.
-</div>
-<div id="ref-el2026package" class="csl-entry" role="listitem">
-El Badisy, Imad, Roch Giorgi, and Maintainer Imad El Badisy. 2026. <span>“Package <span>‘missCforest’</span>.”</span>
-</div>
-<div id="ref-el2024multi" class="csl-entry" role="listitem">
-El Badisy, Imad, Nathalie Graffeo, Mohamed Khalis, and Roch Giorgi. 2024. <span>“Multi-Metric Comparison of Machine Learning Imputation Methods with Application to Breast Cancer Survival.”</span> <em>BMC Medical Research Methodology</em> 24 (1): 191.
-</div>
-<div id="ref-el2023co10" class="csl-entry" role="listitem">
-El Badisy, I, C Nejjari, A Naim, K El Rhaz, M Khalis, and R Giorgi. 2023. <span>“CO10. 6-Imputation Des Donn<span>é</span>es Manquantes Par Un m<span>é</span>ta-Algorithme (metaCART): <span class="nocase">é</span>tude de Simulation.”</span> <em>Epidemiology and Public Health= Revue d’Epid<span>é</span>miologie Et de Sant<span>é</span> Publique</em> 71: 101632.
-</div>
-<div id="ref-RJ-2026-008" class="csl-entry" role="listitem">
-EL-BADISY, Imad. 2026. <span>“The r Journal: SurvDNN: Survival Deep Learning Models for Tabular Data.”</span> <em>The R Journal</em> 18: 384–99. <a href="https://doi.org/10.32614/RJ-2026-008">https://doi.org/10.32614/RJ-2026-008</a>.
-</div>
-<div id="ref-houdou2023particulatedust" class="csl-entry" role="listitem">
-Houdou, Anass, Imad El Badisy, Sammila Abdala, Kenza Khomsi, and Mohamed Khalis. 2023. <span>“A Machine Learning Approach for Particulate Dust Forecasting in Morocco.”</span> <em>ISEE Conference Abstracts</em>.
-</div>
-<div id="ref-houdou2024interpretable" class="csl-entry" role="listitem">
-Houdou, Anass, Imad El Badisy, Kenza Khomsi, Sammila Andrade Abdala, Fayez Abdulla, Houda Najmi, Majdouline Obtel, Lahcen Belyamani, Azeddine Ibrahimi, and Mohamed Khalis. 2024. <span>“Interpretable Machine Learning Approaches for Forecasting and Predicting Air Pollution: A Systematic Review.”</span> <em>Aerosol and Air Quality Research</em> 24 (1): 230151.
-</div>
-<div id="ref-houdou2025enhancing" class="csl-entry" role="listitem">
-Houdou, Anass, Kenza Khomsi, Luca Delle Monache, Weiming Hu, Saber Boutayeb, Lahcen Belyamani, Fayez Abdulla, Imad El Badisy, Wael K Al-Delaimy, and Mohamed Khalis. 2025. <span>“Enhancing 5-Day Particulate Matter (PM10) Forecasts in Morocco Using u-Net: A Deep Learning Approach.”</span> <em>Atmospheric Research</em>, 108439.
-</div>
-<div id="ref-houdou2023forecastingpm10" class="csl-entry" role="listitem">
-Houdou, Anass, Kenza Khomsi, Radouane Leghrib, Mohamed Khalis, et al. 2023. <span>“Forecasting Particulate Matter (PM10) Using Machine Learning Algorithms in Agadir.”</span> <em>ISEE Conference Abstracts</em>.
-</div>
-<div id="ref-jallal2023physicians" class="csl-entry" role="listitem">
-Jallal, Manar, Kenza Berrada, Oumnia Bouaddi, Imad El Badisy, Hafida Charaka, Zineb Serhier, Mohammed Bennani Othmani, Chakib Nejjari, and Mohamed Khalis. 2023. <span>“How Physicians in a Moroccan Tertiary Care Center Perceive Teleconsultation During COVID-19 Pandemic?”</span> <em>Telemedicine and e-Health</em> 29 (2): 284–92.
-</div>
-<div id="ref-kadi2025differentiating" class="csl-entry" role="listitem">
-Kadi, Chaimae, Narjisse Ahmadi, Anass Houdou, Imad El Badisy, Oumnia Bouaddi, Zakaria Mennane, Nouhaila Najimi, et al. 2025. <span>“Differentiating Latent Tuberculosis from Active Tuberculosis Through Activation Phenotypes and Chemokine Markers HLA-DR, CD38, MCP-1, and RANTES: A Systematic Review and Meta-Analysis.”</span> <em>Biomarker Insights</em> 20: 11772719241312776.
-</div>
-<div id="ref-khalis2024cluster" class="csl-entry" role="listitem">
-Khalis, Mohamed, Imad Elbadisy, Oumnia Bouaddi, Amy Luo, Amina Bendriouich, Badr Addahri, Hafida Charaka, et al. 2024. <span>“Cluster Analysis of Cancer Knowledge, Attitudes and Behaviors in the Moroccan Population.”</span> <em>BMC Cancer</em> 24 (1): 12226. <a href="https://doi.org/10.1186/s12885-024-12226-5">https://doi.org/10.1186/s12885-024-12226-5</a>.
-</div>
-<div id="ref-khalis2023tobacco" class="csl-entry" role="listitem">
-Khalis, Mohamed, Jonathan Muhunga Wa Tembo, Latifa Elmouden, Asmaa Hatim, Oumnia Bouaddi, Hafida Charaka, Bouchra Assarag, et al. 2023. <span>“Tobacco Use Among Dental Students in Morocco: Opportunities for Professional Cancer Education.”</span> <em>Journal of Cancer Education</em> 38 (3): 821–28.
-</div>
-<div id="ref-khalis2022relationship" class="csl-entry" role="listitem">
-Khalis, Mohamed, Aly Badara Toure, Imad El Badisy, Kenza Khomsi, Houda Najmi, Oumnia Bouaddi, Abdelghafour Marfak, Wael K Al-Delaimy, Mohamed Berraho, and Chakib Nejjari. 2022. <span>“Relationship Between Meteorological and Air Quality Parameters and COVID-19 in Casablanca Region, Morocco.”</span> <em>International Journal of Environmental Research and Public Health</em> 19 (9): 4989.
-</div>
-<div id="ref-lamchabbek2026global" class="csl-entry" role="listitem">
-Lamchabbek, Najoua, Inge Huybrechts, Imad El Badisy, Salim El Kouzzib, Nada Benajiba, Elodie Faure, and Mohamed Khalis. 2026. <span>“Global Assessment of the Relationship Between Breast Cancer Risk and Dietary Intake: An Ecological Study.”</span> <em>American Journal of Health Promotion</em> 40 (5): 591–600.
-</div>
-<div id="ref-lamchabbek2026adherence" class="csl-entry" role="listitem">
-Lamchabbek, N, S Mrah, N Mane, C Elattabi, I El Badisy, A Bour, FZ El M’rabet, et al. 2026. <span>“Adherence to WCRF/AICR Cancer Prevention Recommendations and Reduction in Breast Cancer Risk: Results of a Large-Scale Case-Control Study in Morocco.”</span> <em>The British Journal of Nutrition</em>, 1–29.
-</div>
-<div id="ref-le20225" class="csl-entry" role="listitem">
-Le Goff-Pronost, Myriam, Imad El Badisy, Quentin Dejonghe, Caroline De Pauw, Tanguy Lagorsse, Bastien Affeltranger, and Estelle Borne. 2022. <span>“5 Years of Early Management of Skin Cancer by Tele-Dermatology: What Have We Learned from Real-World Data?”</span> In <em>INTERNATIONAL CONFERENCES ON e-SOCIETY 2022 AND MOBILE LEARNING 2022</em>, 85.
-</div>
-<div id="ref-le2021dynamiques" class="csl-entry" role="listitem">
-Le Stum, Mathieu, Guillaume Dardenne, Imad El Badisy, Thomas Gicquel, Myriam Le Goff-Pronost, and E Stindel. 2021. <span>“Dynamiques Des Poses de Proth<span>è</span>se de Genou En France. Projection <span class="nocase">à</span> 2030.”</span> In <em>Colloque Annuel de l’institut Brestois En Biologie Sant<span>é</span> Mati<span>è</span>re (IBSAM)</em>.
-</div>
-<div id="ref-lyubareva2021plateformisation" class="csl-entry" role="listitem">
-Lyubareva, Inna, Julien Mesangeau, Nadira Boudjani, Imad El Badisy, and Laurent Brisson. 2021. <span>“La Plateformisation Des m<span>é</span>dias Fran<span>ç</span>ais Et Le Ton Du d<span>é</span>bat Public. Exemple de YouTube.”</span> <em>Communication. Information m<span>é</span>dias Th<span>é</span>ories Pratiques</em> 38 (2).
-</div>
-<div id="ref-lyubareva2022evolution" class="csl-entry" role="listitem">
-Lyubareva, Inna, Fabrice Rochelandet, and Imad El Badisy. 2022. <span>“Evolution of Business Models and Industrial Organization. Uncertainty, Competition and Imitation Behavior in the French Press Industry.”</span> In <em>16th International Conference on Arts and Cultural Management</em>.
-</div>
-<div id="ref-lyubareva2025imitation" class="csl-entry" role="listitem">
-———. 2025. <span>“Imitation of Business Models: The Case of Online News Industry in France.”</span> <em>International Journal of Arts Management</em> 27 (2): 67–85.
-</div>
-<div id="ref-zbiri2024private" class="csl-entry" role="listitem">
-Zbiri, Saad, Abdelali Belghiti Alaoui, Imad El Badisy, Najib Diouri, Sanaa Belabbes, Radouane Belouali, and Zakaria Belrhiti. 2024. <span>“Private Hospitals in Low-and Middle-Income Countries: A Typology Using the Cluster Method, the Case of Morocco.”</span> <em>BMC Health Services Research</em> 24 (1): 1231.
-</div>
-</div>
 
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
