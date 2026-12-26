@@ -1,0 +1,29 @@
+---
+title: "Contact"
+format:
+  html:
+    page-layout: full
+header-includes: |
+  <link rel="stylesheet" href="assets/contact.css">
+resources:
+  - assets/contact.css
+---
+
+Feel free to reach out about collaborations, consulting, or simply to say hello.
+
+I also welcome feedback on my educational materials and R packages, whether something was helpful or could be improved.
+
+<p class="contact-email">
+<a href="mailto:elbadisyimad@gmail.com">{{< fa envelope >}} elbadisyimad@gmail.com</a>
+</p>
+
+<a class="link-dark me-1" href="https://ma.linkedin.com/in/imad-el-badisy-360018281" title="LinkedIn" target="_blank" rel="noopener">{{< fa brands linkedin >}}</a>
+<a class="link-dark me-1" href="https://github.com/ielbadisy" title="GitHub" target="_blank" rel="noopener">{{< fa brands github >}}</a>
+
+## License
+
+Content on this site, including the [notes](notes.qmd), is released under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/) unless stated otherwise. Software released under [my packages](https://github.com/ielbadisy) is licensed independently; see each package's repository for its specific license.
+
+## Accessibility
+
+This site uses a color palette meeting WCAG 2.1 AA contrast, alternative text for informative images, readable font faces, and light and dark themes. If you encounter any accessibility barriers, please [get in touch](mailto:elbadisyimad@gmail.com).

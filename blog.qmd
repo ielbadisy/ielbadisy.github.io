@@ -1,0 +1,22 @@
+---
+title: "Blog"
+format:
+  html:
+    page-layout: full
+listing:
+  id: blog-listing
+  contents:
+    - "blog/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  fields: [title, subtitle, date, categories]
+  feed: true
+---
+
+Notes and write-ups on the R packages and methods I build, mostly biostatistics, survival analysis, and machine learning for health data.
+
+::: {#blog-listing}
+:::

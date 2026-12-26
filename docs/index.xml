@@ -6,14 +6,9 @@
       version="2.0">
 <channel>
 <title>Imad El Badisy</title>
-<link>https://elbadisyimad.com/</link>
-<atom:link href="https://elbadisyimad.com/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://elbadisyimad.com/blog.html</link>
+<atom:link href="https://elbadisyimad.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Imad El Badisy, PhD. Computational methodologist and health data scientist building software for machine learning and computational biostatistics.</description>
-<image>
-<url>https://elbadisyimad.com/profile.jpg</url>
-<title>Imad El Badisy</title>
-<link>https://elbadisyimad.com/</link>
-</image>
 <generator>quarto-1.8.24</generator>
 <lastBuildDate>Sun, 04 Oct 2026 23:00:00 GMT</lastBuildDate>
 <item>
@@ -254,7 +249,7 @@ font-style: inherit;">pak</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://pak.r-lib.org/reference/pak.html">pak</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/pak/man/pak.html">pak</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="st" style="color: #20794D;
 background-color: null;
@@ -1762,7 +1757,7 @@ font-style: inherit;">ggplot2</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://ggplot2.tidyverse.org/reference/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/ggplot2/man/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="st" style="color: #20794D;
 background-color: null;
@@ -1833,7 +1828,7 @@ font-style: inherit;">p</span></span></code></pre></div></div>
   <title>survalis: An Interpretable Survival Machine Learning Framework in R</title>
   <dc:creator>Imad El Badisy</dc:creator>
   <link>https://elbadisyimad.com/blog/2026-03-30-survalis/</link>
-  <description><![CDATA[ <p>Comparing survival models in R usually means learning a different interface for each one: <code><a href="https://rdrr.io/pkg/survival/man/coxph.html">coxph()</a></code>, <code><a href="https://www.randomforestsrc.org//reference/rfsrc.html">randomForestSRC::rfsrc()</a></code>, <code><a href="https://rdrr.io/pkg/xgboost/man/xgb.train.html">xgboost::xgb.train()</a></code>, and a deep survival network all expect different data shapes and return different prediction objects. <strong>survalis</strong> was built to close that gap: a unified framework for survival machine learning with a consistent contract for fitting, prediction, evaluation, and interpretation.</p>
+  <description><![CDATA[ <p>Comparing survival models in R usually means learning a different interface for each one: <code><a href="https://rdrr.io/pkg/survival/man/coxph.html">coxph()</a></code>, <code><a href="https://rdrr.io/pkg/randomForestSRC/man/rfsrc.html">randomForestSRC::rfsrc()</a></code>, <code><a href="https://rdrr.io/pkg/xgboost/man/xgb.train.html">xgboost::xgb.train()</a></code>, and a deep survival network all expect different data shapes and return different prediction objects. <strong>survalis</strong> was built to close that gap: a unified framework for survival machine learning with a consistent contract for fitting, prediction, evaluation, and interpretation.</p>
 <section id="core-philosophy" class="level2"><h2 class="anchored" data-anchor-id="core-philosophy">Core philosophy</h2>
 <p>Every learner in survalis follows the same pattern:</p>
 <ul>
@@ -2103,7 +2098,7 @@ font-style: inherit;">ggplot2</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://ggplot2.tidyverse.org/reference/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/ggplot2/man/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="st" style="color: #20794D;
 background-color: null;
@@ -2755,7 +2750,7 @@ font-style: inherit;">torch</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://torch.mlverse.org/docs/reference/torch_manual_seed.html">torch_manual_seed</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/torch/man/torch_manual_seed.html">torch_manual_seed</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="fl" style="color: #AD0000;
 background-color: null;
@@ -3006,7 +3001,7 @@ font-style: inherit;">torch</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://torch.mlverse.org/docs/reference/torch_manual_seed.html">torch_manual_seed</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/torch/man/torch_manual_seed.html">torch_manual_seed</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="fl" style="color: #AD0000;
 background-color: null;
@@ -3304,7 +3299,7 @@ font-style: inherit;">ggplot2</span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://ggplot2.tidyverse.org/reference/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;"><a href="https://rdrr.io/pkg/ggplot2/man/ggsave.html">ggsave</a></span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="st" style="color: #20794D;
 background-color: null;
@@ -3388,7 +3383,7 @@ font-style: inherit;">)</span></span></code></pre></div></div>
 </div>
 </div>
 </section><section id="hyperparameter-tuning-with-cross-validation" class="level2"><h2 class="anchored" data-anchor-id="hyperparameter-tuning-with-cross-validation">Hyperparameter tuning with cross-validation</h2>
-<p><code><a href="https://rdrr.io/pkg/survdnn/man/tune_survdnn.html">tune_survdnn()</a></code> runs a grid search over the hyperparameter space with K-fold cross-validation. <code>param_grid</code> is a named list crossed via <code><a href="https://tidyr.tidyverse.org/reference/expand.html">tidyr::crossing()</a></code>, and must include <code>hidden</code>, <code>lr</code>, <code>activation</code>, <code>epochs</code>, <code>.loss_fn</code>, and <code>loss_name</code>:</p>
+<p><code><a href="https://rdrr.io/pkg/survdnn/man/tune_survdnn.html">tune_survdnn()</a></code> runs a grid search over the hyperparameter space with K-fold cross-validation. <code>param_grid</code> is a named list crossed via <code><a href="https://rdrr.io/pkg/tidyr/man/expand.html">tidyr::crossing()</a></code>, and must include <code>hidden</code>, <code>lr</code>, <code>activation</code>, <code>epochs</code>, <code>.loss_fn</code>, and <code>loss_name</code>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10" style="background: #f1f3f5;"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va" style="color: #111111;
 background-color: null;
 font-style: inherit;">grid</span> <span class="op" style="color: #5E5E5E;
@@ -3825,7 +3820,7 @@ font-style: inherit;">]</span></span></code></pre></div></div>
 </div>
 </div>
 </section><section id="evaluation" class="level2"><h2 class="anchored" data-anchor-id="evaluation">Evaluation</h2>
-<p>When the true values are known (after amputation, or from a simulation), <code><a href="https://rdrr.io/pkg/mimar/man/evaluate.html">evaluate()</a></code> computes recovery metrics comparing imputed to true values:</p>
+<p>When the true values are known (after amputation, or from a simulation), <code>evaluate()</code> computes recovery metrics comparing imputed to true values:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8" style="background: #f1f3f5;"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va" style="color: #111111;
 background-color: null;
@@ -3833,7 +3828,7 @@ font-style: inherit;">diag</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;"><a href="https://rdrr.io/pkg/mimar/man/evaluate.html">evaluate</a></span><span class="op" style="color: #5E5E5E;
+font-style: inherit;">evaluate</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">(</span><span class="va" style="color: #111111;
 background-color: null;

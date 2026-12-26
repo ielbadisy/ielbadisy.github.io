@@ -1,8 +1,16 @@
 project:
   type: website
   output-dir: docs
+  post-render: cp docs/blog.xml docs/index.xml  # keep the original RSS address alive
   render:
     - index.qmd
+    - background.qmd
+    - teaching.qmd
+    - software.qmd
+    - publications.qmd
+    - notes.qmd
+    - blog.qmd
+    - contact.qmd
     - 404.qmd
     - notes/deep-survival-networks.qmd
     - notes/survival-trajectory-phenotypes.qmd
@@ -50,25 +58,25 @@ website:
     right:
       - text: Background
         aria-label: "Background"
-        href: index.qmd#background
+        href: background.qmd
       - text: Teaching
         aria-label: "Teaching"
-        href: index.qmd#teaching
+        href: teaching.qmd
       - text: Software
         aria-label: "Software"
-        href: index.qmd#software
+        href: software.qmd
       - text: Publications
         aria-label: "Publications"
-        href: index.qmd#publications
+        href: publications.qmd
       - text: Notes
         aria-label: "Notes"
-        href: index.qmd#notes
+        href: notes.qmd
       - text: Blog
         aria-label: "Blog"
-        href: index.qmd#blog
+        href: blog.qmd
       - text: Contact
         aria-label: "Contact"
-        href: index.qmd#contact
+        href: contact.qmd
       - text: CV
         aria-label: "CV"
         href: cv/cv.pdf
