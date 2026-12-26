@@ -46,20 +46,17 @@ resources:
 ---
 
 ::: {#hero-heading}
-<div class="h1">Imad El Badisy</div>
+I am a computational methodologist. I develop statistical and machine learning methods for health data, and turn them into open-source [R packages](software.qmd). My work focuses on survival analysis, missing data, and agentic data science: making LLM-based workflows correct and reproducible.
 
-I am Head of the AI and Data Science Service at the Mohammed VI Center for Research and Innovation (CM6RI), Rabat. I develop statistical and machine learning methods for health data, in survival analysis, missing data, scientific machine learning and agentic data science, and turn them into open-source [software](software.qmd). I also work on clinical prediction, evidence synthesis and health economics.
+I head the AI and Data Science Service at the Mohammed VI Center for Research and Innovation (CM6RI) in Rabat, and hold a PhD in Biomedical Sciences from Aix-Marseille University.
 
-Contact: [elbadisyimad@gmail.com](mailto:elbadisyimad@gmail.com) · [ielbadisy@cm6.ma](mailto:ielbadisy@cm6.ma)
+[Background](background.qmd) · [CV (PDF)](cv/cv.pdf) · [Email](mailto:elbadisyimad@gmail.com)
 
 :::
 
-## About me
+::: {.grid}
 
-I received my PhD in Biomedical Sciences from Aix-Marseille University (SESSTIM laboratory), with a thesis on missing data and machine learning methods for survival analysis. My current work also covers agentic data science: LLM-based workflows for data science, and software designed so these workflows run correctly and reproducibly.
-
-See my [education and experience](background.qmd) or download my [CV (PDF)](cv/cv.pdf).
-
+::: {.g-col-12 .g-col-lg-6}
 ## Research
 
 My methodological research centers on four areas:
@@ -69,6 +66,9 @@ My methodological research centers on four areas:
 - **Missing data imputation**: machine learning imputation methods and their evaluation, particularly for survival outcomes.
 - **Agentic data science**: LLM-based agents that plan and run data science workflows, and software designed so that these agents can use it correctly, reproducibly, and safely.
 
+:::
+
+::: {.g-col-12 .g-col-lg-6}
 ## Consulting
 
 I provide independent methodological and statistical consulting for health research teams, from study design through publication.
@@ -79,3 +79,7 @@ I provide independent methodological and statistical consulting for health resea
 - Machine learning prediction for health outcomes
 - Health economics and cost-effectiveness studies
 - Custom R package and tool development
+
+:::
+
+:::
